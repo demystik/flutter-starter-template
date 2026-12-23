@@ -12,7 +12,7 @@ and used everywhere. No more hardcoded values, no more inconsistent UI.
 -   Spacing and border radius tokens — no more magic numbers
 -   Light & dark theme — one switch, entire app flips
 -   Reusable components built on top of tokens: AppButton, AppCard, AppTextField, AppChip
--   Zero hardcoded values anywhere in the UI
+-   Reusable style tokens for consistent screens
 
 ## 📂 Folder Structure
     lib/
@@ -58,6 +58,10 @@ configured — buttons, inputs, cards, app bar, dividers, snack bars.
 | `AppTextField` | Text input with focused, error, and disabled border states |
 | `AppChip` | Selectable chip with filled and outlined variants + delete support |
 
+## Widget tests
+
+Run `flutter test test/app_button_test.dart` to check loading, disabled and recovery behaviour across all four button variants.
+
 ## 🌙 Dark Mode
 Because all components reference `Theme.of(context).colorScheme` instead
 of hardcoded colors, dark mode works automatically. Just toggle
@@ -66,8 +70,8 @@ of hardcoded colors, dark mode works automatically. Just toggle
 ## 🏁 Getting Started
 
 ```bash
-git clone https://github.com/demystik/flutter_design_system_starter.git
-cd flutter_design_system_starter
+git clone https://github.com/demystik/flutter-starter-template.git
+cd flutter-starter-template
 flutter pub get
 flutter run
 ```
